@@ -58,3 +58,18 @@ if __name__ == "__main__":
       "bo-luat-hinh-su-36-2026.md",
       "BỘ LUẬT HÌNH SỰ (Luật số: 36/2026/QH16)",
   )
+## Danh mục văn bản
+
+1. **[Công ước Hà Nội (2025)](./cong-uoc-ha-noi-2025/cong-uoc-ha-noi.md)**
+   - *Tên đầy đủ:* Công ước của Liên hợp quốc về chống tội phạm mạng (Tăng cường hợp tác quốc tế nhằm đấu tranh với một số tội phạm được thực hiện thông qua hệ thống công nghệ thông tin và truyền thông và nhằm chia sẻ chứng cứ là dữ liệu điện tử của các tội phạm nghiêm trọng)[cite: 10].
+   - *Cấu trúc:* 9 Chương, 68 Điều[cite: 7, 9].
+   - *Mở ký:* Tại Hà Nội năm 2025 và sau đó tại Trụ sở Liên Hợp Quốc ở New York đến hết ngày 31/12/2026[cite: 65].
+
+2. **[Bộ luật Hình sự số 36/2026/QH16](./bo-luat-hinh-su-36-2026-QH16/README.md)**
+   - *Cơ quan ban hành:* Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam[cite: 68].
+   - *Căn cứ:* Hiến pháp nước CHXHCN Việt Nam (đã được sửa đổi, bổ sung theo Nghị quyết số 203/2025/QH15)[cite: 68].
+   - *Phạm vi:* Quy định về tội phạm, trách nhiệm hình sự (bao gồm cả pháp nhân thương mại) và hình phạt[cite: 68].
+
+## Hướng dẫn đóng góp & Cập nhật
+- Khi chỉnh sửa văn bản, vui lòng giữ nguyên cấu trúc Heading (`## Chương`, `### Điều`) để GitHub tự động sinh mục lục.
+- Chạy script trong thư mục `/scripts` nếu cần cập nhật lại từ file PDF gốc.
